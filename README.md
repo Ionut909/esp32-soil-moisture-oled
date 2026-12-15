@@ -6,7 +6,7 @@ A compact plant hydration monitor built with an **ESP32 LOLIN C3 Pico**, a **Cap
 
 | Dry — Needs Watering (< 30%) | Optimal Moisture (30% – 69%) | Too Wet (≥ 70%) |
 | :---: | :---: | :---: |
-| <img src="dry_display" alt="Dry soil 14%" width="190"> | <img src="optimal_display.png" alt="Optimal moisture 48%" width="190"> | <img src="wet_display" alt="Too wet 100%" width="190"> |
+| <img src="dry_display.png" alt="Dry soil 14%" width="190"> | <img src="optimal_display.png" alt="Optimal moisture 48%" width="190"> | <img src="wet_display.png" alt="Too wet 100%" width="190"> |
 | **Droplet icon** | **Checkmark icon** | **X icon** |
 
 ## Features
